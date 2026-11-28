@@ -102,7 +102,7 @@ dev = [
     "hypothesis~=6.168",
     # Validates the served OpenAPI document against the OpenAPI specification itself.
     "openapi-spec-validator~=0.9",
-    "pyrefly==1.4.1", # PyCharm uses it.
+    "pyrefly==1.5.0", # PyCharm uses it.
 ]
 
 [build-system]
