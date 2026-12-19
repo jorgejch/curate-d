@@ -856,7 +856,7 @@ requires-dist = [
     { name = "aioboto3", specifier = "~=15.5.0" },
     { name = "alembic", specifier = "~=1.20" },
     { name = "cryptography", specifier = "==50.0.2" },
-    { name = "dbos", extras = ["otel"], specifier = "==3.5.0" },
+    { name = "dbos", extras = ["otel"], specifier = "==3.8.0" },
     { name = "fastapi", specifier = "==0.165.2" },
     { name = "httpx", specifier = "~=0.28" },
     { name = "httpx2", specifier = "==2.16.2" },
@@ -896,7 +896,7 @@ dev = [
 
 [[package]]
 name = "dbos"
-version = "3.5.0"
+version = "3.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -907,9 +907,9 @@ dependencies = [
     { name = "sqlalchemy", extra = ["asyncio"] },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3b/f5/62915a118f1f873d6767372da78351721b6b4b7c6abb3b60ba03b70b038a/dbos-3.5.0.tar.gz", hash = "sha256:8005419054f2442d4a4041fc248e3940bae81af5e5b166e258256de562d1819f", size = 598043, upload-time = "2026-11-10T16:19:08.175Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/09/4679433d390597a7d218621e7e8105d6d33d74a6e98e1ab70ba09bb93aa7/dbos-3.8.0.tar.gz", hash = "sha256:8140850cc980365da807ccb41824d1a85578a47190579b721b8b424f4b537424", size = 717663, upload-time = "2026-12-15T16:46:20.965Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/3e/a3d19004f520444aa410bd4302196e50a044c401fbd3d8b49dd89f7b1e8a/dbos-3.5.0-py3-none-any.whl", hash = "sha256:d92cde12b0ffa00b85af682ee5eb40d51d466873095f3efac64b660f743b72f2", size = 283906, upload-time = "2026-11-10T16:19:06.219Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/04/d92d0cc3880d3406bd601721e22c52ac5d797821e3b0f92a56b8a803d124/dbos-3.8.0-py3-none-any.whl", hash = "sha256:9a9b07a82fd9efd244868651d496cb1e9878e646b3b7390cd7df076639ab5250", size = 329374, upload-time = "2026-12-15T16:46:18.982Z" },
 ]
 
 [package.optional-dependencies]
